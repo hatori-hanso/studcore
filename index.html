@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0a2f4f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#07131f" media="(prefers-color-scheme: dark)">
+
+<title>StudCore — образовательная платформа для медиков: консультации, знания, практика</title>
+<meta name="description" content="StudCore — единая информационная консультационная система в области медицины для студентов «Лечебного дела», преподавателей и практикующих врачей. Клинические разборы, индивидуальные онлайн-консультации с врачом-терапевтом и актуальная база знаний.">
+<meta name="keywords" content="медицинское образование, лечебное дело, StudCore, клинические разборы, консультации врачей, платформа для студентов-медиков, нормальная анатомия, гистология, биохимия, физиология">
+<meta name="author" content="StudCore">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://studcore.ru/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="StudCore">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="StudCore — образовательная платформа для медиков">
+<meta property="og:description" content="Единая информационная консультационная система в области медицины: для студентов «Лечебного дела», преподавателей и практикующих врачей.">
+<meta property="og:url" content="https://studcore.ru/">
+<meta property="og:image" content="https://studcore.ru/og-image.png">
+<meta property="og:image:alt" content="Интерфейс образовательной платформы StudCore">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="StudCore — образовательная платформа для медиков">
+<meta name="twitter:description" content="Клинические разборы, индивидуальные онлайн-консультации с врачом и актуальная база знаний для студентов-медиков.">
+<meta name="twitter:image" content="https://studcore.ru/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a2f4f'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%2314b8a6' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://studcore.ru/#organization",
+      "name": "StudCore",
+      "alternateName": "StudCore — медицинская образовательная платформа",
+      "url": "https://studcore.ru/",
+      "logo": "https://studcore.ru/logo.png",
+      "description": "Единая информационная консультационная система в области медицины для студентов специальности «Лечебное дело», преподавателей и практикующих врачей.",
+      "areaServed": "RU",
+      "inLanguage": "ru"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://studcore.ru/#website",
+      "url": "https://studcore.ru/",
+      "name": "StudCore",
+      "inLanguage": "ru",
+      "publisher": { "@id": "https://studcore.ru/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://studcore.ru/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Что такое StudCore?",
+          "acceptedAnswer": { "@type": "Answer", "text": "StudCore — единая информационная консультационная система в области медицины. Платформа объединяет базу клинических знаний, индивидуальные онлайн-консультации с врачом-терапевтом, а также инструменты для подготовки студентов специальности «Лечебное дело»." }
+        },
+        {
+          "@type": "Question",
+          "name": "Подходит ли платформа студентам младших курсов?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Да. Материалы структурированы по курсам и дисциплинам: от базовых предметов до клинических дисциплин и производственной практики." }
+        },
+        {
+          "@type": "Question",
+          "name": "Как проходят онлайн-консультации?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Индивидуальные онлайн-консультации проводит врач-терапевт Сат Д. М. Вы описываете учебный или клинический вопрос и при необходимости прикладываете данные кейса. Консультации платные, запись — по электронной почте." }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли пользоваться StudCore с телефона?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Да, интерфейс адаптирован для смартфонов, планшетов и настольных компьютеров." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --brand-900:#062038;
+  --brand-800:#0a2f4f;
+  --brand-700:#10426b;
+  --accent:#14b8a6;
+  --accent-600:#0d9488;
+  --accent-soft:#d6f5f1;
+  --bg:#ffffff;
+  --bg-soft:#f4f9fc;
+  --surface:#ffffff;
+  --surface-2:#f8fbfd;
+  --text:#0f2233;
+  --muted:#54677a;
+  --border:#e2ebf2;
+  --shadow-sm:0 1px 2px rgba(9,35,58,.06);
+  --shadow-md:0 8px 24px rgba(9,35,58,.08);
+  --shadow-lg:0 24px 60px rgba(9,35,58,.14);
+  --radius-sm:12px;
+  --radius:18px;
+  --radius-lg:26px;
+  --container:1160px;
+  --gutter:clamp(16px, 4vw, 32px);
+  --font-sans:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+              "Noto Sans", Arial, "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#07131f;
+    --bg-soft:#0a1a29;
+    --surface:#0f2133;
+    --surface-2:#122738;
+    --text:#e9f2f9;
+    --muted:#a3b6c7;
+    --border:#1d3549;
+    --accent-soft:#0b3a37;
+    --shadow-md:0 8px 24px rgba(0,0,0,.35);
+    --shadow-lg:0 24px 60px rgba(0,0,0,.5);
+  }
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+body{
+  margin:0; font-family:var(--font-sans);
+  font-size:clamp(16px, .95rem + .15vw, 17.5px);
+  line-height:1.65; color:var(--text); background:var(--bg);
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+img,svg{ max-width:100%; display:block; }
+h1,h2,h3,h4{ margin:0 0 .5em; line-height:1.15; letter-spacing:-.02em; font-weight:800; text-wrap:balance; }
+h1{ font-size:clamp(2rem, 1.2rem + 3.4vw, 3.5rem); }
+h2{ font-size:clamp(1.6rem, 1.1rem + 2vw, 2.5rem); }
+h3{ font-size:clamp(1.15rem, 1rem + .6vw, 1.35rem); }
+p{ margin:0 0 1em; text-wrap:pretty; }
+a{ color:var(--accent-600); text-decoration:none; }
+a:hover{ text-decoration:underline; }
+:focus-visible{ outline:3px solid var(--accent); outline-offset:3px; border-radius:6px; }
+.container{ width:100%; max-width:var(--container); margin-inline:auto; padding-inline:var(--gutter); }
+section[id], article[id]{ scroll-margin-top:96px; }
+.skip-link{ position:absolute; left:-9999px; top:0; background:var(--accent-600); color:#fff; padding:.8rem 1.2rem; border-radius:0 0 10px 0; z-index:200; }
+.skip-link:focus{ left:0; }
+
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:.5rem;
+  padding:.85rem 1.5rem; border-radius:999px; border:1px solid transparent;
+  font:inherit; font-weight:700; font-size:.95rem; cursor:pointer;
+  transition:transform .18s var(--ease), box-shadow .18s var(--ease),
+             background-color .18s var(--ease), color .18s var(--ease);
+  text-decoration:none !important; white-space:nowrap;
+}
+.btn:hover{ transform:translateY(-2px); }
+.btn:active{ transform:translateY(0); }
+.btn--primary{ background:linear-gradient(135deg, var(--accent) 0%, var(--accent-600) 100%); color:#04201d; box-shadow:0 10px 24px rgba(20,184,166,.32); }
+.btn--primary:hover{ box-shadow:0 14px 32px rgba(20,184,166,.42); }
+.btn--ghost{ background:transparent; color:var(--text); border-color:var(--border); }
+.btn--ghost:hover{ background:var(--surface-2); border-color:var(--accent); }
+.btn--light{ background:#fff; color:var(--brand-800); box-shadow:var(--shadow-md); }
+
+/* Шапка */
+.header{
+  position:sticky; top:0; z-index:100;
+  background:color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter:saturate(180%) blur(14px); -webkit-backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .25s var(--ease), background .25s var(--ease);
+}
+.header.is-scrolled{ border-bottom-color:var(--border); }
+.header__inner{ position:relative; display:flex; align-items:center; gap:1rem; min-height:72px; }
+.logo{
+  display:inline-flex; align-items:center; gap:.6rem;
+  color:var(--text); text-decoration:none !important;
+  font-weight:800; font-size:1.2rem; letter-spacing:-.03em; margin-right:auto;
+}
+.logo__mark{
+  width:38px; height:38px; border-radius:11px;
+  background:linear-gradient(140deg, var(--brand-800), var(--brand-700));
+  display:grid; place-items:center; flex:none;
+  box-shadow:0 6px 16px rgba(10,47,79,.28);
+}
+.logo__mark svg{ width:20px; height:20px; }
+.logo__text span{ color:var(--accent-600); }
+.menu-btn{
+  display:inline-flex; align-items:center; gap:.6rem;
+  padding:.6rem 1.1rem .6rem .95rem; border-radius:999px;
+  border:1px solid var(--border); background:var(--surface); color:var(--text);
+  font:inherit; font-weight:700; font-size:.9rem; cursor:pointer;
+  box-shadow:var(--shadow-sm);
+  transition:border-color .2s var(--ease), background .2s var(--ease), transform .18s var(--ease);
+}
+.menu-btn:hover{ border-color:var(--accent); transform:translateY(-1px); }
+.menu-btn__icon{ position:relative; width:18px; height:14px; display:block; flex:none; }
+.menu-btn__icon span{
+  position:absolute; left:0; width:100%; height:2px; border-radius:2px;
+  background:var(--text);
+  transition:transform .25s var(--ease), opacity .2s var(--ease), background .2s;
+}
+.menu-btn__icon span:nth-child(1){ top:0; }
+.menu-btn__icon span:nth-child(2){ top:6px; }
+.menu-btn__icon span:nth-child(3){ top:12px; }
+.menu-btn[aria-expanded="true"]{ border-color:var(--accent); }
+.menu-btn[aria-expanded="true"] .menu-btn__icon span:nth-child(1){ transform:translateY(6px) rotate(45deg); }
+.menu-btn[aria-expanded="true"] .menu-btn__icon span:nth-child(2){ opacity:0; }
+.menu-btn[aria-expanded="true"] .menu-btn__icon span:nth-child(3){ transform:translateY(-6px) rotate(-45deg); }
+
+.nav{
+  position:absolute; top:calc(100% + 10px); right:0; z-index:110;
+  min-width:300px; max-width:min(360px, calc(100vw - 2 * var(--gutter)));
+  background:var(--surface); border:1px solid var(--border);
+  border-radius:var(--radius); box-shadow:var(--shadow-lg);
+  padding:.5rem; display:none;
+}
+.nav.is-open{ display:block; animation:navIn .22s var(--ease); }
+@keyframes navIn{ from{ opacity:0; transform:translateY(-6px); } to{ opacity:1; transform:translateY(0); } }
+.nav__list{ list-style:none; margin:0; padding:0; display:grid; gap:.15rem; }
+.nav__list a{
+  display:block; padding:.7rem .9rem; border-radius:10px;
+  color:var(--text); font-weight:600; font-size:.92rem; line-height:1.35;
+  text-decoration:none;
+  transition:background .18s var(--ease), color .18s var(--ease);
+}
+.nav__list a:hover{ background:var(--surface-2); color:var(--accent-600); text-decoration:none; }
+@media (max-width: 480px){ .nav{ left:0; right:0; min-width:0; max-width:none; } }
+
+/* Hero */
+.hero{
+  position:relative; padding:clamp(3.5rem, 8vw, 7rem) 0 clamp(3rem, 6vw, 5.5rem);
+  overflow:hidden;
+  background:
+    radial-gradient(900px 480px at 82% -10%, rgba(20,184,166,.20), transparent 62%),
+    radial-gradient(760px 420px at 5% 5%, rgba(16,66,107,.14), transparent 60%),
+    var(--bg);
+}
+.hero__inner{ max-width:840px; margin-inline:auto; text-align:center; }
+.hero__badge{
+  display:inline-flex; align-items:center; gap:.5rem;
+  padding:.45rem .95rem .45rem .6rem; border-radius:999px;
+  background:var(--accent-soft); color:var(--accent-600);
+  font-size:.83rem; font-weight:700; letter-spacing:.01em;
+  margin-bottom:1.4rem;
+  border:1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+}
+.hero__badge-dot{
+  width:8px; height:8px; border-radius:50%;
+  background:var(--accent);
+  box-shadow:0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent);
+  animation:pulse 2.4s infinite;
+}
+@keyframes pulse{
+  0%,100%{ box-shadow:0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent); }
+  50%{ box-shadow:0 0 0 8px color-mix(in srgb, var(--accent) 0%, transparent); }
+}
+.hero h1{ margin-bottom:1rem; }
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg, var(--accent-600), var(--accent));
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:transparent;
+}
+.hero__lead{
+  font-size:clamp(1rem, .95rem + .35vw, 1.18rem);
+  color:var(--muted); max-width:58ch; margin-inline:auto; margin-bottom:1.8rem;
+}
+.hero__actions{ display:flex; flex-wrap:wrap; gap:.8rem; justify-content:center; margin-bottom:2rem; }
+.hero__meta{
+  display:flex; flex-wrap:wrap; gap:1.5rem; justify-content:center;
+  list-style:none; margin:0; padding:0; font-size:.88rem; color:var(--muted);
+}
+.hero__meta li{ display:flex; align-items:center; gap:.45rem; font-weight:600; }
+.hero__meta svg{ color:var(--accent-600); flex:none; }
+
+/* Секции */
+.section{ padding:clamp(3rem, 6vw, 5.5rem) 0; }
+.section--soft{ background:var(--bg-soft); }
+.section__head{ max-width:720px; margin:0 auto clamp(2rem, 4vw, 3rem); text-align:center; }
+.eyebrow{
+  display:inline-block; font-size:.78rem; font-weight:800; letter-spacing:.13em;
+  text-transform:uppercase; color:var(--accent-600); margin-bottom:.8rem;
+}
+.section__head p{ color:var(--muted); font-size:clamp(.98rem, .95rem + .25vw, 1.1rem); margin:0; }
+
+.grid{ display:grid; gap:clamp(1rem, 2.2vw, 1.5rem); }
+.grid--3{ grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); }
+
+/* Карточки */
+.card{
+  background:var(--surface); border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:clamp(1.25rem, 2.4vw, 1.8rem);
+  box-shadow:var(--shadow-sm);
+  transition:transform .25s var(--ease), box-shadow .25s var(--ease),
+             border-color .25s var(--ease);
+  height:100%; position:relative;
+  display:flex; flex-direction:column;
+}
+.card h3{ margin-bottom:.55rem; }
+.card p{ color:var(--muted); font-size:.94rem; margin:0; }
+
+.card__icon{
+  width:48px; height:48px; border-radius:14px;
+  display:grid; place-items:center;
+  background:var(--accent-soft); color:var(--accent-600);
+  margin-bottom:1.1rem;
+}
+.card__icon svg{ width:24px; height:24px; }
+
+/* Кликабельная карточка-ссылка */
+.card-link{
+  display:block; color:inherit; text-decoration:none;
+  height:100%; border-radius:var(--radius);
+}
+.card-link:hover{ text-decoration:none; }
+.card-link:hover .card,
+.card-link:focus-visible .card{
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-md);
+  border-color:color-mix(in srgb, var(--accent) 40%, var(--border));
+}
+
+.card-badge{
+  position:absolute; top:1rem; right:1rem;
+  font-size:.68rem; font-weight:800; letter-spacing:.06em;
+  text-transform:uppercase;
+  padding:.25rem .6rem; border-radius:999px;
+  background:var(--surface-2); border:1px solid var(--border);
+  color:var(--muted);
+}
+.card-badge--ready{
+  background:var(--accent-soft);
+  border-color:color-mix(in srgb, var(--accent) 35%, transparent);
+  color:var(--accent-600);
+}
+
+.card-link__cta{
+  margin-top:auto; padding-top:1.25rem;
+  display:flex; align-items:center; gap:.5rem;
+  font-size:.86rem; font-weight:700;
+  color:var(--accent-600);
+  transition:gap .22s var(--ease);
+}
+.card-link__cta svg{ transition:transform .22s var(--ease); }
+.card-link:hover .card-link__cta{ gap:.75rem; }
+.card-link:hover .card-link__cta svg{ transform:translateX(3px); }
+.card-link__cta--muted{ color:var(--muted); }
+
+/* Аудитория */
+.audience-card{ position:relative; overflow:hidden; }
+.audience-card::before{
+  content:""; position:absolute; inset:0 0 auto 0;
+  height:4px; background:linear-gradient(90deg, var(--accent), transparent);
+  opacity:0; transition:opacity .25s var(--ease);
+}
+.audience-card:hover::before{ opacity:1; }
+.audience-card ul{
+  list-style:none; margin:1rem 0 0; padding:0;
+  display:grid; gap:.55rem; font-size:.9rem; color:var(--muted);
+}
+.audience-card li{ display:flex; gap:.55rem; align-items:flex-start; }
+.audience-card li svg{ flex:none; margin-top:.28em; color:var(--accent-600); }
+
+/* Шаги */
+.steps{ display:grid; gap:clamp(1rem, 2.4vw, 1.5rem); counter-reset:step; }
+@media (min-width: 760px){ .steps{ grid-template-columns:repeat(4, 1fr); } }
+.step{
+  position:relative; background:var(--surface); border:1px solid var(--border);
+  border-radius:var(--radius); padding:clamp(1.2rem, 2.2vw, 1.6rem);
+  counter-increment:step;
+}
+.step::before{
+  content:counter(step, decimal-leading-zero);
+  display:block; font-size:1.9rem; font-weight:800; letter-spacing:-.04em;
+  color:color-mix(in srgb, var(--accent) 55%, transparent);
+  margin-bottom:.6rem; line-height:1;
+}
+.step h3{ font-size:1.05rem; margin-bottom:.4rem; }
+.step p{ font-size:.9rem; color:var(--muted); margin:0; }
+
+/* Преимущества */
+.advantages{
+  background:
+    radial-gradient(700px 380px at 15% 0%, rgba(20,184,166,.22), transparent 60%),
+    linear-gradient(150deg, var(--brand-900) 0%, var(--brand-800) 55%, var(--brand-700) 100%);
+  color:#eaf6ff; border-radius:var(--radius-lg);
+  padding:clamp(2rem, 4.5vw, 3.2rem); box-shadow:var(--shadow-lg);
+}
+.advantages__grid{
+  display:grid; gap:clamp(1.5rem, 3.5vw, 2.4rem);
+  grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
+}
+.adv{ display:flex; gap:1rem; align-items:flex-start; }
+.adv__icon{
+  width:48px; height:48px; border-radius:14px;
+  display:grid; place-items:center; flex:none;
+  background:rgba(20,184,166,.14);
+  border:1px solid rgba(20,184,166,.38); color:var(--accent);
+}
+.adv__icon svg{ width:24px; height:24px; }
+.adv h3{ color:#fff; font-size:1.05rem; margin-bottom:.35rem; }
+.adv p{ color:rgba(234,246,255,.74); font-size:.9rem; margin:0; }
+
+/* FAQ */
+.faq{ max-width:820px; margin-inline:auto; display:grid; gap:.75rem; }
+.faq details{
+  background:var(--surface); border:1px solid var(--border);
+  border-radius:var(--radius-sm); padding:0; overflow:hidden;
+  transition:border-color .2s var(--ease), box-shadow .2s var(--ease);
+}
+.faq details[open]{
+  border-color:color-mix(in srgb, var(--accent) 45%, var(--border));
+  box-shadow:var(--shadow-sm);
+}
+.faq summary{
+  cursor:pointer; padding:1.05rem 3rem 1.05rem 1.25rem;
+  font-weight:700; font-size:.98rem; list-style:none;
+  position:relative; user-select:none;
+}
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary::after{
+  content:""; position:absolute; right:1.25rem; top:50%;
+  width:10px; height:10px;
+  border-right:2px solid var(--accent-600); border-bottom:2px solid var(--accent-600);
+  transform:translateY(-70%) rotate(45deg);
+  transition:transform .25s var(--ease);
+}
+.faq details[open] summary::after{ transform:translateY(-30%) rotate(-135deg); }
+.faq .faq__body{ padding:0 1.25rem 1.2rem; color:var(--muted); font-size:.94rem; }
+.faq .faq__body p:last-child{ margin-bottom:0; }
+
+/* CTA */
+.cta{
+  position:relative; overflow:hidden;
+  border-radius:var(--radius-lg);
+  padding:clamp(2.2rem, 5vw, 4rem) clamp(1.4rem, 4vw, 3.5rem);
+  text-align:center; color:#eaf6ff;
+  background:
+    radial-gradient(600px 320px at 80% 20%, rgba(20,184,166,.35), transparent 65%),
+    linear-gradient(140deg, var(--brand-900), var(--brand-700));
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{ color:#fff; margin-bottom:.7rem; }
+.cta p{
+  color:rgba(234,246,255,.78); max-width:56ch;
+  margin:0 auto 1.9rem;
+  font-size:clamp(.96rem, .93rem + .3vw, 1.1rem);
+}
+.cta__actions{ display:flex; flex-wrap:wrap; gap:.8rem; justify-content:center; }
+.cta .btn--ghost{ color:#eaf6ff; border-color:rgba(234,246,255,.35); }
+.cta .btn--ghost:hover{ background:rgba(255,255,255,.1); border-color:rgba(234,246,255,.7); }
+
+/* Футер */
+.footer{
+  border-top:1px solid var(--border); background:var(--bg-soft);
+  padding:clamp(2.5rem, 5vw, 3.5rem) 0 1.5rem;
+  margin-top:clamp(2rem, 5vw, 4rem);
+}
+.footer__grid{
+  display:grid; gap:2rem;
+  grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));
+  margin-bottom:2rem;
+}
+.footer__brand{ max-width:320px; }
+.footer__brand .logo{ margin-bottom:.9rem; }
+.footer__brand p{ font-size:.88rem; color:var(--muted); margin:0; }
+.footer h4{
+  font-size:.8rem; font-weight:800; text-transform:uppercase; letter-spacing:.11em;
+  color:var(--muted); margin:0 0 1rem;
+}
+.footer ul{ list-style:none; margin:0; padding:0; display:grid; gap:.6rem; }
+.footer ul a{
+  color:var(--text); font-size:.9rem; text-decoration:none; opacity:.85;
+  transition:opacity .18s var(--ease), color .18s var(--ease);
+}
+.footer ul a:hover{ opacity:1; color:var(--accent-600); text-decoration:none; }
+
+.footer__contact{
+  padding:1.15rem 1.35rem;
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+  background:var(--surface);
+  margin-bottom:1.5rem;
+  font-size:.9rem; color:var(--muted); line-height:1.6;
+}
+.footer__contact p{ margin:0; }
+.footer__contact strong{ color:var(--text); }
+.footer__contact a{ font-weight:600; }
+
+.footer__bottom{
+  border-top:1px solid var(--border); padding-top:1.5rem;
+  display:flex; flex-wrap:wrap; gap:1rem;
+  align-items:center; justify-content:space-between;
+  font-size:.83rem; color:var(--muted);
+}
+.footer__bottom p{ margin:0; }
+
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior:auto; }
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+  }
+}
+@media print{
+  .header, .cta, .footer{ display:none; }
+  body{ color:#000; background:#fff; }
+}
+</style>
+</head>
+
+<body>
+<a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a class="logo" href="index.html" aria-label="StudCore — на главную">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#14b8a6" stroke-width="3" stroke-linecap="round">
+          <path d="M12 4v16M4 12h16"/>
+        </svg>
+      </span>
+      <span class="logo__text">Stud<span>Core</span></span>
+    </a>
+
+    <button class="menu-btn" type="button"
+            aria-expanded="false" aria-controls="primary-nav" aria-label="Открыть меню">
+      <span class="menu-btn__icon" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span>Меню</span>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="Основная навигация">
+      <ul class="nav__list">
+        <li><a href="#guide-freshman">Гайд для первокурсников</a></li>
+        <li><a href="#guide-senior">Гайд для старшекурсников</a></li>
+        <li><a href="anatomy.html">Нормальная анатомия с курсом эмбриологии</a></li>
+        <li><a href="#histology">Гистология</a></li>
+        <li><a href="#biology">Биология</a></li>
+        <li><a href="#biochem">Биохимия</a></li>
+        <li><a href="#physiology">Нормальная физиология</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__inner">
+      <p class="hero__badge">
+        <span class="hero__badge-dot" aria-hidden="true"></span>
+        Единая консультационная система в медицине
+      </p>
+      <h1 id="hero-title">Знания, консультации и клиническая практика — <em>в одном месте</em></h1>
+      <p class="hero__lead">
+        StudCore объединяет студентов специальности «Лечебное дело» и практикующих
+        врачей в единую информационную среду: клинические разборы, индивидуальные
+        онлайн-консультации с врачом-терапевтом и актуальная база знаний.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#features">
+          Смотреть возможности
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+        </a>
+        <a class="btn btn--ghost" href="#how">Как это работает</a>
+      </div>
+      <ul class="hero__meta">
+        <li>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5"/>
+          </svg>
+          База знаний в открытом доступе
+        </li>
+        <li>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5"/>
+          </svg>
+          Материалы по ФГОС
+        </li>
+        <li>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5"/>
+          </svg>
+          Работает на любом устройстве
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Возможности</span>
+        <h2 id="features-title">Всё для учебной и клинической работы</h2>
+        <p>От первого курса до самостоятельной практики — инструменты, которые
+           закрывают разрыв между теорией и реальным клиническим решением.</p>
+      </div>
+      <div class="grid grid--3">
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5V6a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 1.5Z"/>
+              <path d="M8 8h7M8 12h7"/>
+            </svg>
+          </div>
+          <h3>База клинических знаний</h3>
+          <p>Структурированные алгоритмы диагностики и лечения, протоколы и
+             справочники — с указанием источников и даты актуализации.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.8-.8L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/>
+            </svg>
+          </div>
+          <h3>Платные онлайн-консультации</h3>
+          <p>Индивидуальные онлайн-консультации с врачом-терапевтом Сат Д. М.:
+             разбор сложных тем, помощь с клиническими задачами, подготовка к экзаменам.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 17l5-6 4 4 5-8 4 5"/>
+              <path d="M3 21h18"/>
+            </svg>
+          </div>
+          <h3>Клинические разборы</h3>
+          <p>Реальные и учебные кейсы с пошаговым разбором: анамнез, обследование,
+             дифференциальный диагноз и тактика ведения.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="m20 20-3.5-3.5"/>
+            </svg>
+          </div>
+          <h3>Быстрый поиск по базе</h3>
+          <p>Находите нужный протокол, симптом или препарат за секунды — по ключевым
+             словам, дисциплинам и клиническим сценариям.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2 4 6v6c0 5 3.4 9 8 10 4.6-1 8-5 8-10V6l-8-4Z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>Проверенный контент</h3>
+          <p>Каждый материал проходит рецензирование практикующим врачом и
+             профильными специалистами перед публикацией.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="6" y="2" width="12" height="20" rx="2.5"/>
+              <path d="M11 18h2"/>
+            </svg>
+          </div>
+          <h3>Мобильность</h3>
+          <p>Адаптивный интерфейс для смартфонов и планшетов: готовьтесь к
+             занятию в дороге или разбирайте кейс на дежурстве.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- РАЗДЕЛЫ -->
+  <section class="section section--soft" id="sections" aria-labelledby="sections-title">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Разделы</span>
+        <h2 id="sections-title">Учебные направления</h2>
+        <p>Материалы по ключевым дисциплинам медицинского образования —
+           от адаптации на первом курсе до клинических дисциплин.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <!-- Гайд для первокурсников -->
+        <a class="card-link" href="#sections" aria-label="Гайд для первокурсников — раздел в разработке">
+          <article class="card" id="guide-freshman">
+            <span class="card-badge">Скоро</span>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="m16 8-4 4-4 4 4-4 4-4Z"/>
+              </svg>
+            </div>
+            <h3>Гайд для первокурсников</h3>
+            <p>Как адаптироваться к медицинскому вузу, выстроить режим учёбы и
+               разобраться в базовых предметах с первых недель.</p>
+            <span class="card-link__cta card-link__cta--muted">
+              В разработке
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </span>
+          </article>
+        </a>
+
+        <!-- Гайд для старшекурсников -->
+        <a class="card-link" href="#sections" aria-label="Гайд для старшекурсников — раздел в разработке">
+          <article class="card" id="guide-senior">
+            <span class="card-badge">Скоро</span>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <circle cx="12" cy="12" r="6"/>
+                <circle cx="12" cy="12" r="2"/>
+              </svg>
+            </div>
+            <h3>Гайд для старшекурсников</h3>
+            <p>Переход к клиническим дисциплинам, подготовка к практике и
+               аккредитации — что важно на старших курсах.</p>
+            <span class="card-link__cta card-link__cta--muted">
+              В разработке
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </span>
+          </article>
+        </a>
+
+        <!-- Анатомия — готова -->
+        <a class="card-link" href="anatomy.html" aria-label="Нормальная анатомия с курсом эмбриологии — открыть раздел">
+          <article class="card" id="anatomy">
+            <span class="card-badge card-badge--ready">Доступно</span>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="5" r="2.5"/>
+                <path d="M12 7.5V15M12 15l-3.5 6M12 15l3.5 6M6 11l6-1 6 1"/>
+              </svg>
+            </div>
+            <h3>Нормальная анатомия с курсом эмбриологии</h3>
+            <p>Строение тела человека и основы эмбрионального развития — с
+               наглядными схемами и разбором ключевых тем.</p>
+            <span class="card-link__cta">
+              Открыть раздел
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </span>
+          </article>
+        </a>
+
+        <!-- Гистология -->
+        <a class="card-link" href="#sections" aria-label="Гистология — раздел в разработке">
+          <article class="card" id="histology">
+            <span class="card-badge">Скоро</span>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 18h12"/>
+                <path d="M9 18V9a3 3 0 0 1 6 0v9"/>
+                <path d="M12 18v-3"/>
+              </svg>
+            </div>
+            <h3>Гистология</h3>
+            <p>Микроскопическое строение тканей и органов: препараты, атласы и
+               объяснение гистологических схем.</p>
+            <span class="card-link__cta card-link__cta--muted">
+              В разработке
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </span>
+          </article>
+        </a>
+
+        <!-- Биология -->
+        <a class="card-link" href="#sections" aria-label="Биология — раздел в разработке">
+          <article class="card" id="biology">
+            <span class="card-badge">Скоро</span>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 3c0 6 10 6 10 12M17 3c0 6-10 6-10 12"/>
+                <path d="M9 7h6M9 11h6M9 15h6"/>
+              </svg>
+            </div>
+            <h3>Биология</h3>
+            <p>Общая биология, генетика и медицинские аспекты — от базовых понятий
+               до задач, встречающихся на экзаменах.</p>
+            <span class="card-link__cta card-link__cta--muted">
+              В разработке
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </span>
+          </article>
+        </a>
+
+        <!-- Биохимия -->
+        <a class="card-link" href="#sections" aria-label="Биохимия — раздел в разработке">
+          <article class="card" id="biochem">
+            <span class="card-badge">Скоро</span>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 3h6M10 3v6L5 19a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-10V3"/>
+              </svg>
+            </div>
+            <h3>Биохимия</h3>
+            <p>Метаболические пути, ферменты и клинически значимые показатели —
+               структурированные конспекты и разборы.</p>
+            <span class="card-link__cta card-link__cta--muted">
+              В разработке
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </span>
+          </article>
+        </a>
+
+        <!-- Нормальная физиология -->
+        <a class="card-link" href="#sections" aria-label="Нормальная физиология — раздел в разработке">
+          <article class="card" id="physiology">
+            <span class="card-badge">Скоро</span>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 12h4l2-7 4 14 2-7h6"/>
+              </svg>
+            </div>
+            <h3>Нормальная физиология</h3>
+            <p>Функционирование систем организма в норме — с опорой на понятные
+               схемы и клинически ориентированные примеры.</p>
+            <span class="card-link__cta card-link__cta--muted">
+              В разработке
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </span>
+          </article>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="audience" aria-labelledby="audience-title">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Для кого</span>
+        <h2 id="audience-title">Одна платформа — разные задачи</h2>
+        <p>StudCore подстраивается под задачи каждого участника образовательного
+           и клинического процесса.</p>
+      </div>
+      <div class="grid grid--3">
+        <article class="card audience-card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10 12 5 2 10l10 5 10-5Z"/>
+              <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/>
+            </svg>
+          </div>
+          <h3>Студентам «Лечебного дела»</h3>
+          <p>Готовьтесь к занятиям и экзаменам по проверенным материалам.</p>
+          <ul>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Учебные планы по курсам и дисциплинам</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Тренажёры клинических задач</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Индивидуальные консультации с врачом</li>
+          </ul>
+        </article>
+        <article class="card audience-card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5V6a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 1.5Z"/>
+              <path d="M9 8h6"/>
+            </svg>
+          </div>
+          <h3>Преподавателям</h3>
+          <p>Методические материалы и клинические кейсы для занятий.</p>
+          <ul>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Готовые кейсы и методические материалы</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Подборки заданий по темам</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Материалы для семинаров и практик</li>
+          </ul>
+        </article>
+        <article class="card audience-card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2v20M2 12h20"/>
+            </svg>
+          </div>
+          <h3>Практикующим врачам</h3>
+          <p>Делитесь опытом и оставайтесь в курсе актуальных рекомендаций.</p>
+          <ul>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Экспертное рецензирование материалов</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Быстрый доступ к протоколам</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Сотрудничество с платформой</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft" id="how" aria-labelledby="how-title">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Процесс</span>
+        <h2 id="how-title">Как это работает</h2>
+        <p>Четыре шага от знакомства с платформой до уверенного клинического мышления.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Выбор дисциплины</h3>
+          <p>Откройте нужный раздел — анатомию, гистологию, биохимию или другой предмет.</p>
+        </div>
+        <div class="step">
+          <h3>Изучение</h3>
+          <p>Работайте с базой знаний и алгоритмами, переходя от теории к клиническим сценариям.</p>
+        </div>
+        <div class="step">
+          <h3>Консультация</h3>
+          <p>Запишитесь на индивидуальную платную онлайн-консультацию с врачом-терапевтом.</p>
+        </div>
+        <div class="step">
+          <h3>Практика</h3>
+          <p>Закрепляйте материал на тренажёрах и разбирайте новые клинические случаи.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="advantages" aria-labelledby="advantages-title">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Преимущества</span>
+        <h2 id="advantages-title">Опора на стандарты и реальную практику</h2>
+        <p>Контент StudCore выстроен вокруг официальных требований и живого
+           клинического опыта, а не абстрактной теории.</p>
+      </div>
+      <div class="advantages">
+        <div class="advantages__grid">
+          <div class="adv">
+            <div class="adv__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10 12 5 2 10l10 5 10-5Z"/>
+                <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Соответствие стандартам ФГОС</h3>
+              <p>Структура материалов и учебных планов выстроена в соответствии
+                 с федеральными государственными образовательными стандартами
+                 по специальности «Лечебное дело».</p>
+            </div>
+          </div>
+          <div class="adv">
+            <div class="adv__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2 4 6v6c0 5 3.4 9 8 10 4.6-1 8-5 8-10V6l-8-4Z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Клинические рекомендации Минздрава РФ</h3>
+              <p>Алгоритмы диагностики и лечения опираются на действующие
+                 клинические рекомендации и протоколы Министерства
+                 здравоохранения Российской Федерации.</p>
+            </div>
+          </div>
+          <div class="adv">
+            <div class="adv__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 17l5-6 4 4 5-8 4 5"/>
+                <path d="M3 21h18"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Клинические примеры</h3>
+              <p>Разборы конкретных клинических случаев с пошаговым анализом
+                 помогают связать теоретические знания с реальной практикой
+                 у постели пациента.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">Частые вопросы</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Что такое StudCore?</summary>
+          <div class="faq__body">
+            <p>StudCore — единая информационная консультационная система в области
+               медицины. Платформа объединяет базу клинических знаний,
+               индивидуальные онлайн-консультации с врачом-терапевтом, а также
+               инструменты подготовки для студентов специальности «Лечебное дело».</p>
+          </div>
+        </details>
+        <details>
+          <summary>Подходит ли платформа студентам младших курсов?</summary>
+          <div class="faq__body">
+            <p>Да. Материалы структурированы по курсам и дисциплинам — от базовых
+               предметов до клинических дисциплин и производственной практики.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Как проходят онлайн-консультации?</summary>
+          <div class="faq__body">
+            <p>Индивидуальные онлайн-консультации проводит врач-терапевт Сат Д. М.
+               Вы описываете учебный или клинический вопрос, при необходимости
+               прикладываете данные кейса. Врач отвечает в онлайн-формате, даёт
+               ссылки на релевантные разделы базы знаний и обосновывает решение.
+               Консультации платные — запись по электронной почте.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Как записаться на консультацию?</summary>
+          <div class="faq__body">
+            <p>Напишите на <a href="mailto:dovedsat@gmail.com">dovedsat@gmail.com</a>
+               с кратким описанием вопроса. В ответ вы получите условия, стоимость
+               и удобное время онлайн-встречи.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Соответствует ли контент образовательным стандартам?</summary>
+          <div class="faq__body">
+            <p>Материалы разрабатываются с опорой на действующие ФГОС и клинические
+               рекомендации Минздрава РФ, проходят рецензирование практикующим
+               врачом и профильными специалистами.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Можно ли пользоваться StudCore с телефона?</summary>
+          <div class="faq__body">
+            <p>Да, интерфейс адаптирован для смартфонов, планшетов и настольных
+               компьютеров. Достаточно современного браузера — установка не требуется.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cta" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <h2 id="cta-title">Учитесь на реальных клинических задачах</h2>
+        <p>Изучайте базу знаний, разбирайте кейсы и получайте индивидуальные
+           онлайн-консультации у врача-терапевта по сложным темам.</p>
+        <div class="cta__actions">
+          <a class="btn btn--light" href="#sections">Открыть разделы</a>
+          <a class="btn btn--ghost" href="#faq">Частые вопросы</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="index.html" aria-label="StudCore — на главную">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#14b8a6" stroke-width="3" stroke-linecap="round">
+              <path d="M12 4v16M4 12h16"/>
+            </svg>
+          </span>
+          <span class="logo__text">Stud<span>Core</span></span>
+        </a>
+        <p>Единая информационная консультационная система в области медицины
+           для студентов, преподавателей и практикующих врачей.</p>
+      </div>
+
+      <nav aria-labelledby="footer-platform">
+        <h4 id="footer-platform">Разделы</h4>
+        <ul>
+          <li><a href="#guide-freshman">Гайд для первокурсников</a></li>
+          <li><a href="#guide-senior">Гайд для старшекурсников</a></li>
+          <li><a href="anatomy.html">Нормальная анатомия</a></li>
+          <li><a href="#histology">Гистология</a></li>
+          <li><a href="#biology">Биология</a></li>
+          <li><a href="#biochem">Биохимия</a></li>
+          <li><a href="#physiology">Нормальная физиология</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-labelledby="footer-platform2">
+        <h4 id="footer-platform2">Платформа</h4>
+        <ul>
+          <li><a href="#features">Возможности</a></li>
+          <li><a href="#audience">Для кого</a></li>
+          <li><a href="#how">Как это работает</a></li>
+          <li><a href="#advantages">Преимущества</a></li>
+          <li><a href="#faq">Частые вопросы</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-labelledby="footer-legal">
+        <h4 id="footer-legal">Документы</h4>
+        <ul>
+          <li><a href="/privacy">Политика конфиденциальности</a></li>
+          <li><a href="/terms">Пользовательское соглашение</a></li>
+          <li><a href="/accessibility">Доступность</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__contact">
+      <p>
+        По вопросам сотрудничества, индивидуальных онлайн-консультаций:
+        <strong>Сат Д. М.</strong> — врач-терапевт, диплом с отличием
+        (Амурская ГМА, «Лечебное дело») ·
+        <a href="mailto:dovedsat@gmail.com">dovedsat@gmail.com</a>
+      </p>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span id="year">2025</span> StudCore. Все права защищены.</p>
+      <p>Материалы платформы носят образовательный характер.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var toggle = document.querySelector('.menu-btn');
+  var nav    = document.getElementById('primary-nav');
+  function openMenu(open) {
+    if (!toggle || !nav) return;
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+    nav.classList.toggle('is-open', open);
+  }
+  if (toggle && nav) {
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var isOpen = toggle.getAttribute('aria-expanded') === 'true';
+      openMenu(!isOpen);
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a')) { openMenu(false); }
+    });
+    document.addEventListener('click', function (e) {
+      if (!nav.classList.contains('is-open')) return;
+      if (!nav.contains(e.target) && !toggle.contains(e.target)) {
+        openMenu(false);
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+        openMenu(false);
+        toggle.focus();
+      }
+    });
+  }
+  var header = document.querySelector('.header');
+  if (header) {
+    var onScroll = function () {
+      header.classList.toggle('is-scrolled', window.scrollY > 8);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+  var year = document.getElementById('year');
+  if (year) { year.textContent = new Date().getFullYear(); }
+})();
+</script>
+</body>
+</html>
